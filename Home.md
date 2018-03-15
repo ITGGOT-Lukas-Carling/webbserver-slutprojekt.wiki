@@ -1,3 +1,4 @@
+### 2018-03-15
 ## Vad har jag gjort?
 Idag har jag påbörjat arbetet genom att skapa en projektbeskrivning. Denna innehåller information om vad arbetet handlar om. Funktionalitet, produktbeskrivning samt information om varje funktionalitet. Idén till arbetet var redan påbörjad och därför behövdes inte någon "brainstorming". Vagrant sattes även upp för att nästa lektion enkelt kunna komma igång med arbetet.
 
