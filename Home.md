@@ -1,3 +1,13 @@
+### 2018-03-29
+## Vad har jag gjort?
+Det jag gjort idag var att färdigställa min projektbeskrivning. Nu är all information med dock finns det saker som kan förbättras. Efter projektbeskrivningen påbörjade jag arbetet med kodningen där jag efter att skapat en bra filstruktur började med att skapa en bra simpel layout för alla vyer.
+
+## Vad var svårt? / Vad hade jag problem med?
+Det jag hade svårt med var att grundligt skapa en projektbeskrivning då jag i många fall påbörjar arbetet direkt utan en direkt plan om vad som skall hända. Sedan uppstod det också problem med att css-filen ej kunde hittas och det var på grund av att jag gjort en filstruktur och sedan glömt att byta namn i layout-filen till den lokalisering den befann sig i nu.
+
+## Vad ska jag göra nästa gång?
+Nästa gång har jag som mål att sätta upp mitt login system samt möjligtvis även få upp chatten. Forumet med vän-vän är något jag kommer lägga mot slutet då det förmodligen kommer skapa problem och behöver tid. Därför vill jag få klart det enkla först så jag kan lägga mer tid på det svåra.
+
 ### 2018-03-22
 ## Vad har jag gjort?
 Idag fixade jag min filstruktur samt påbörjade / avslutade skissen för hur vyerna skulle se ut. Det blev inte riktigt som jag hade tänkt mig då jag först hade trott att jag skulle påbörja arbetet idag men istället var jag tvungen att fortsätta med grunden / förberedelserna.
