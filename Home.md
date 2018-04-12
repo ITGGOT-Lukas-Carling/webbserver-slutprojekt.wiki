@@ -1,3 +1,18 @@
+### datum
+## Vad har jag gjort?
+## Vad var svårt? / Vad hade jag problem med?
+## Vad ska jag göra nästa gång?
+
+### 2018-04-12
+## Vad har jag gjort?
+Idag har jag fixat register samt funktioner i modulo. Inte så stor framgång idag på grund av många fel. 
+
+## Vad var svårt? / Vad hade jag problem med?
+Problem som uppstod var att det uppkom många problem vid modulo-hantering samt var det svårt att hantera databasen. För att lösa problemen började jag med felsökning vilket tog tid.
+
+## Vad ska jag göra nästa gång?
+Nästa lektion vill jag färdigställa login samt se till så att chatten fungerar som den skall.
+
 ### 2018-03-29
 ## Vad har jag gjort?
 Det jag gjort idag var att färdigställa min projektbeskrivning. Nu är all information med dock finns det saker som kan förbättras. Efter projektbeskrivningen påbörjade jag arbetet med kodningen där jag efter att skapat en bra filstruktur började med att skapa en bra simpel layout för alla vyer.
