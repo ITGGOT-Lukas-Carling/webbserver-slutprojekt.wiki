@@ -3,6 +3,16 @@
 ## Vad var svårt? / Vad hade jag problem med?
 ## Vad ska jag göra nästa gång?
 
+### 2018-04-19
+## Vad har jag gjort?
+Idag har jag färdigställt login, register samt chattfunktionen. Vi hade även en kort genomgång över vad arbetet innebär och eventuella steg som krävs för att man skall hinna bli klar innan deadline.
+
+## Vad var svårt? / Vad hade jag problem med?
+Chatten hade några problem då jag inte ville att rutan man skriver i skall befinna sig i samma ruta som den där all text finns i. Sedan glömde jag även att stänga mina länkar vilket gjorde hela sidan till en länk.
+
+## Vad ska jag göra nästa gång?
+Fortsätta koda och förbättra de routes som finns...
+
 ### 2018-04-12
 ## Vad har jag gjort?
 Idag har jag fixat register samt funktioner i modulo. Inte så stor framgång idag på grund av många fel. 
