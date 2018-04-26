@@ -3,6 +3,16 @@
 ## Vad var svårt? / Vad hade jag problem med?
 ## Vad ska jag göra nästa gång?
 
+### 2018-04-26
+## Vad har jag gjort?
+Dagens lektion har mestadels gått åt till att försöka lösa ett problem som uppstod när jag försökte skicka en variabel som jag fick via params[:variabel]. Det som hände var att när man försökte skicka variabeln till en funktion hade den en ASCII encoding istället för en UTF-8. Detta tog större delen av lektionen vilket inte var så bra eftersom jag vill färdigställa projektet. Dock är det en nödvändig del i mitt arbete och var tvungen att lösas.
+
+## Vad var svårt? / Vad hade jag problem med?
+Problem nämnt ovan var i stort sett det enda problem jag hade.
+
+## Vad ska jag göra nästa gång?
+Nästa gång skall jag färdigställa min många till många relation så att jag kan kontrollera alla delar av projektet för att då kunna avsluta.
+
 ### 2018-04-19
 ## Vad har jag gjort?
 Idag har jag färdigställt login, register samt chattfunktionen. Vi hade även en kort genomgång över vad arbetet innebär och eventuella steg som krävs för att man skall hinna bli klar innan deadline.
