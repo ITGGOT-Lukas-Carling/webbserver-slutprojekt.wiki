@@ -3,6 +3,16 @@
 ## Vad var svårt? / Vad hade jag problem med?
 ## Vad ska jag göra nästa gång?
 
+### 2018-05-03
+## Vad har jag gjort?
+Idag har jag färdigställt hela webbserverprojektet. Vad detta innebär är att jag skapat en många till många relation där användare kan lägga till andra användare. Fixat med XSS samt SQL-injection så att personer ej kommer ha möjligheten att förstöra för webbsidan. Fixat så att koden skall vara mer lättläst.
+
+## Vad var svårt? / Vad hade jag problem med?
+Det svåraste var att fixa med XSS då jag inte var riktigt insatt i hur jag på bästa sätt skulle lösa problemet då websocketen använder sig av många funktioner jag ej har möjlighet att komma åt. För att lösa problemet skapade jag ett filter som skall förhindra vissa saker att användas.
+
+## Vad ska jag göra nästa gång?
+Finns ingen nästa gång :(
+
 ### 2018-04-26
 ## Vad har jag gjort?
 Dagens lektion har mestadels gått åt till att försöka lösa ett problem som uppstod när jag försökte skicka en variabel som jag fick via params[:variabel]. Det som hände var att när man försökte skicka variabeln till en funktion hade den en ASCII encoding istället för en UTF-8. Detta tog större delen av lektionen vilket inte var så bra eftersom jag vill färdigställa projektet. Dock är det en nödvändig del i mitt arbete och var tvungen att lösas.
